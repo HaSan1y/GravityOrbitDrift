@@ -19,11 +19,23 @@ type Track = {
 
 const TRACKS: Track[] = [
   {
-    title: 'Orbital Frequencies',
+    title: 'Suspended Chords',
     album: 'Orbital Frequencies',
     src: '/audio/00-Suspended-Chords.wav',
     duration: '03:38',
-  }
+  },
+  {
+    title: 'Orbital Frequencies',
+    album: 'A4i · Instrumental',
+    src: '/audio/01-Orbital-Frequencies-a4i.mp3',
+    duration: '05:33',
+  },
+  {
+    title: 'Orbital Decay',
+    album: 'A4i · Instrumental',
+    src: '/audio/03-Orbital-Decay-a4i.mp3',
+    duration: '03:13',
+  },
 ];
 
 function fmt(sec: number): string {
