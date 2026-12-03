@@ -63,7 +63,7 @@ export default function Contact() {
               across the void — transmit your message below.
             </p>
 
-            <div className="mt-10 space-y-5 text-sm">
+            {/* <div className="mt-10 space-y-5 text-sm">
               <div>
                 <p className="text-xs uppercase tracking-widest text-slate-500">
                   Booking
@@ -82,7 +82,7 @@ export default function Contact() {
                 </p>
                 <p className="mt-1 text-slate-200">hasan.yildirim@outlook.com</p>
               </div>
-            </div>
+            </div> */}
           </div>
 
           <form
@@ -155,9 +155,8 @@ export default function Contact() {
             {feedback && (
               <p
                 role="status"
-                className={`mt-5 inline-flex items-center gap-2 text-sm ${
-                  status === 'success' ? 'text-nebula-cyan' : 'text-rose-300'
-                }`}
+                className={`mt-5 inline-flex items-center gap-2 text-sm ${status === 'success' ? 'text-nebula-cyan' : 'text-rose-300'
+                  }`}
               >
                 {status === 'success' ? (
                   <Check className="h-4 w-4" />
