@@ -1,11 +1,11 @@
-import { Radio, Instagram, Twitter, Music2, Send, Cloud } from 'lucide-react';
+import { Radio, Instagram, Ticket, Music2, Send, Cloud } from 'lucide-react';
 
 const SOCIALS = [
-  { label: 'Spotify', href: 'https://open.spotify.com', Icon: Music2 },
-  { label: 'SoundCloud', href: 'https://soundcloud.com', Icon: Cloud },
-  { label: 'Instagram', href: 'https://instagram.com', Icon: Instagram },
-  { label: 'Twitter / X', href: 'https://twitter.com', Icon: Twitter },
-  { label: 'Bandcamp', href: 'https://bandcamp.com', Icon: Send },
+  { label: 'Spotify', href: 'https://open.spotify.com/intl-de/artist/3LI2HVYaeWpSJSQ1Flxjkq', Icon: Music2 },
+  { label: 'SoundCloud', href: 'https://soundcloud.com/gravityorbitdrift', Icon: Cloud },
+  { label: 'Instagram', href: 'https://www.instagram.com/gravityorbitdrift/', Icon: Instagram },
+  { label: 'Tiktok', href: 'https://www.tiktok.com/@gravityorbitdrift', Icon: Ticket },
+  { label: 'Tidal', href: 'https://tidal.com/artist/gravityorbitdrift/83341912', Icon: Send },
 ];
 
 const NAV = [

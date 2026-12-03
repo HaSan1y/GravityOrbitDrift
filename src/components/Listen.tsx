@@ -2,16 +2,16 @@ import { ExternalLink, Headphones } from 'lucide-react';
 import TiltCard from './TiltCard';
 
 const PLATFORMS = [
-  { name: 'Spotify', href: 'https://open.spotify.com', color: '#1DB954', initials: '♫' },
-  { name: 'Apple Music', href: 'https://music.apple.com', color: '#FA243C', initials: '' },
-  { name: 'Amazon Music', href: 'https://music.amazon.com', color: '#00A8E1', initials: 'a' },
-  { name: 'TikTok Music', href: 'https://www.tiktok.com/music', color: '#FF2D55', initials: '♪' },
-  { name: 'Instagram Music', href: 'https://www.instagram.com', color: '#E1306C', initials: '◎' },
-  { name: 'iHeartRadio', href: 'https://www.iheart.com', color: '#C6002B', initials: '♥' },
-  { name: 'Tidal', href: 'https://tidal.com', color: '#0FF', initials: 'T' },
-  { name: 'Deezer', href: 'https://www.deezer.com', color: '#FEAA2D', initials: 'D' },
-  { name: 'SoundCloud', href: 'https://soundcloud.com', color: '#FF5500', initials: '☁' },
-  { name: 'Bandcamp', href: 'https://bandcamp.com', color: '#629AA9', initials: 'B' },
+  { name: 'Spotify', href: 'https://open.spotify.com/intl-de/artist/3LI2HVYaeWpSJSQ1Flxjkq', color: '#1DB954', initials: '♫' },
+  { name: 'Apple Music', href: 'https://music.apple.com/us/artist/gravityorbitdrift/6794426832', color: '#FA243C', initials: '' },
+  { name: 'Amazon Music', href: 'https://music.amazon.de/artists/B0HBG8BC3R/gravityorbitdrift', color: '#00A8E1', initials: 'a' },
+  { name: 'TikTok Music', href: 'https://www.tiktok.com/@gravityorbitdrift', color: '#FF2D55', initials: '♪' },
+  { name: 'Instagram Music', href: 'https://www.instagram.com/gravityorbitdrift/', color: '#E1306C', initials: '◎' },
+  { name: 'Tidal', href: 'https://tidal.com/artist/gravityorbitdrift/83341912', color: '#0FF', initials: 'T' },
+  { name: 'Deezer', href: 'https://www.deezer.com/de/artist/405884002', color: '#FEAA2D', initials: 'D' },
+  { name: 'SoundCloud', href: 'https://soundcloud.com/gravityorbitdrift', color: '#FF5500', initials: '☁' },
+  // { name: 'iHeartRadio', href: 'https://www.iheart.com', color: '#C6002B', initials: '♥' },
+  // { name: 'Bandcamp', href: 'https://bandcamp.com', color: '#629AA9', initials: 'B' },
 ];
 // <iframe src="https://www.youtube-nocookie.com/embed/-LLB-gQnAIo?autoplay=1&amp;rel=0&amp;modestbranding=1" title="Koe — turn a song into an AI music video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0"></iframe> //wtf why can this dude embed without being called heuristic by malwarebytes
 
