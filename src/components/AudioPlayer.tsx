@@ -20,20 +20,38 @@ type Track = {
 const TRACKS: Track[] = [
   {
     title: 'Suspended Chords',
-    album: 'Orbital Frequencies',
+    album: 'Clockwork Crescendo · Instrumental',
     src: '/audio/00-Suspended-Chords.wav',
     duration: '03:38',
   },
   {
     title: 'Orbital Frequencies',
-    album: 'A4i · Instrumental',
-    src: '/audio/01-Orbital-Frequencies-a4i.mp3',
+    album: 'Clockwork Crescendo · Instrumental',
+    src: '/audio/04-Orbital-Frequencies-a4i.mp3',
     duration: '05:33',
   },
   {
     title: 'Orbital Decay',
-    album: 'A4i · Instrumental',
-    src: '/audio/03-Orbital-Decay-a4i.mp3',
+    album: 'Clockwork Crescendo · Instrumental',
+    src: '/audio/05-Orbital-Decay-a4i.mp3',
+    duration: '03:13',
+  },
+  {
+    title: 'Event Horizon',
+    album: 'Clockwork Crescendo · Instrumental',
+    src: '/audio/03-Event Horizon.wav',
+    duration: '02:38',
+  },
+  {
+    title: 'Transit',
+    album: 'Clockwork Crescendo · Instrumental',
+    src: '/audio/02-Transit.wav',
+    duration: '02:38',
+  },
+  {
+    title: 'Heliosphere',
+    album: 'Clockwork Crescendo · Instrumental',
+    src: '/audio/01-Heliosphere.wav',
     duration: '03:13',
   },
 ];

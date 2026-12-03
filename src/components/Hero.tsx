@@ -23,7 +23,7 @@ export default function Hero() {
       <div className="container-x flex flex-col items-center text-center">
         <div className="reveal mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] uppercase tracking-widest text-slate-300 backdrop-blur [transform:translateZ(40px)]">
           <Sparkles className="h-3.5 w-3.5 text-nebula-cyan" />
-          New album — Orbital Frequencies — out now
+          New album — Clockwork Crescendo — out now
         </div>
 
         <h1 className="reveal font-display text-5xl font-semibold leading-[1.05] tracking-tight text-white sm:text-7xl md:text-8xl [transform:perspective(800px)_translateZ(60px)]">
