@@ -9,14 +9,27 @@ type Release = {
   blurb: string;
   accent: string;
   glow: string;
+  linkHref?: string;
+  linkLabel?: string;
 };
 
 const RELEASES: Release[] = [
   {
+    title: 'Clockwork Crescendo',
+    year: '2026',
+    type: 'Album',
+    duration: '52:32',
+    blurb: '13 AI-assisted instrumental tracks. Download the full album, cover, and tracklist on Payhip.',
+    accent: 'from-nebula-cyan/30 to-nebula-blue/10',
+    glow: 'rgba(34, 211, 238, 0.25)',
+    linkHref: 'https://payhip.com/b/l0rzA',
+    linkLabel: 'Download album · CHF 9.99',
+  },
+  {
     title: 'Suspended Chords',
     year: '2026',
     type: 'Single',
-    duration: '3.38 min',
+    duration: '3:38 min',
     blurb: 'Eight movements tracing a single orbit — from atmospheric entry to the long drift home.',
     accent: 'from-nebula-cyan/30 to-nebula-blue/10',
     glow: 'rgba(34, 211, 238, 0.25)',
@@ -34,7 +47,7 @@ const RELEASES: Release[] = [
     title: 'Transit',
     year: '2026',
     type: 'Single',
-    duration: '2.38 min',
+    duration: '2:38 min',
     blurb: 'A slow, weightless passage. One chord, drifting, for the full duration of a flyby.',
     accent: 'from-nebula-blue/30 to-nebula-cyan/10',
     glow: 'rgba(59, 130, 246, 0.25)',
@@ -43,7 +56,7 @@ const RELEASES: Release[] = [
     title: 'Event Horizon',
     year: '2026',
     type: 'Single',
-    duration: '2.38 min',
+    duration: '2:38 min',
     blurb: 'The debut. A study in gravity and absence — the sound of light failing to escape.',
     accent: 'from-nebula-indigo/30 to-nebula-violet/10',
     glow: 'rgba(79, 70, 229, 0.25)',
@@ -60,11 +73,11 @@ export default function Releases() {
             Discography
           </p>
           <h2 className="mt-4 font-display text-4xl font-semibold leading-tight text-white md:text-5xl">
-            Release timeline
+            Albums and singles
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-300">
-            A chronological orbit through the catalogue. Each release is
-            mastered as a single continuous listen.
+            Get the full 13-track Clockwork Crescendo album or play featured tracks
+            from the catalogue in the built-in player.
           </p>
         </div>
 
@@ -106,10 +119,12 @@ export default function Releases() {
                     {r.blurb}
                   </p>
                   <a
-                    href="#listen"
+                    href={r.linkHref ?? '#listen'}
+                    target={r.linkHref ? '_blank' : undefined}
+                    rel={r.linkHref ? 'noopener noreferrer' : undefined}
                     className="mt-5 inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-nebula-cyan transition-colors hover:text-white"
                   >
-                    Listen
+                    {r.linkLabel ?? 'Listen'}
                     <span aria-hidden="true">→</span>
                   </a>
                 </div>

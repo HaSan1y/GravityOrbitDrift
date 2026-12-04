@@ -82,6 +82,17 @@ export default function AudioPlayer() {
     a.load();
   }, [current]);
 
+  // Try to start the first track when the player mounts. Browsers may block
+  // audible autoplay until the visitor interacts with the page.
+  useEffect(() => {
+    const a = audioRef.current;
+    if (!a) return;
+    a.volume = volume;
+    a.play()
+      .then(() => setPlaying(true))
+      .catch(() => setPlaying(false));
+  }, []);
+
   const onTimeUpdate = () => {
     const a = audioRef.current;
     if (!a) return;
