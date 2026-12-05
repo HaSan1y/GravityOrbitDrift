@@ -39,12 +39,17 @@ export default function Hero() {
         </p>
 
         <div className="reveal mt-10 flex flex-col items-center gap-4 sm:flex-row [transform:translateZ(50px)]">
-          <a href="#listen" className="btn-primary">
-            <Play className="h-4 w-4" fill="currentColor" />
-            Listen Now
+          <a
+            href="https://payhip.com/b/l0rzA"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+          >
+            Get Clockwork Crescendo · CHF 9.99
           </a>
-          <a href="#releases" className="btn-ghost">
-            Explore Releases
+          <a href="#listen" className="btn-ghost">
+            <Play className="h-4 w-4" fill="currentColor" />
+            Listen to a track
           </a>
         </div>
 
