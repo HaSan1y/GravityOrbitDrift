@@ -48,3 +48,6 @@ ALTER TABLE contact_messages ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "anon_insert_contact" ON contact_messages;
 CREATE POLICY "anon_insert_contact" ON contact_messages
   FOR INSERT TO anon, authenticated WITH CHECK (true);
+
+GRANT USAGE ON SCHEMA public TO anon, authenticated;
+GRANT INSERT ON TABLE newsletter_subscribers, contact_messages TO anon, authenticated;
